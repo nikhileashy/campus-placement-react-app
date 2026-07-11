@@ -1,12 +1,10 @@
 import React from 'react'
+import NavBar from './NavBar'
 
 const DeleteReg = () => {
   return (
       <div>
-      <div>
-        {/* <NavBar/> */}
-      <div>
-        
+        <NavBar/>
       <div className="container" style={{paddingTop:10,marginTop:50}}>
         <h1 align="center" style={{marginBottom:50}}> Remove Student</h1>
         <div className="row justify-content-center ">
@@ -33,8 +31,6 @@ const DeleteReg = () => {
             </div>
         </div>
       </div>
-    </div>
-    </div>
     </div>
   )
 }
